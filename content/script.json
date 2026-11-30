@@ -1,57 +1,57 @@
 {
-  "title": "友達とコスメを貸し借りする危険性",
-  "topic": "メイク・美容の実用知識",
-  "narration": "友達とコスメを共有していませんか？実はそれ、肌トラブルの原因になるんです。直接使う化粧品やブラシは菌が移りやすくなります。米国皮膚科学会も共有しないよう勧めていますよ。",
+  "title": "ウェブサイトのCookieって何？",
+  "topic": "ウェブサイトのCookie",
+  "narration": "ネットで見かけるクッキーって何？実はブラウザに保存される小さな情報なんだ。ログイン状態や設定を覚えてくれてるよ。おかげで毎回パスワードを入れ直さなくていいんだね。",
   "scenes": [
     {
-      "text": "友達とコスメを共有していませんか？",
+      "text": "ネットのクッキーって何？",
       "start": 0,
       "end": 5,
       "illustration_keywords": [
-        "口紅"
+        "クッキー"
       ],
-      "visual_note": "中央に口紅のイラストを1点配置",
-      "highlight": "共有",
+      "visual_note": "クッキーのイラスト",
+      "highlight": "クッキー",
       "motion": "ゆっくり拡大"
     },
     {
-      "text": "実はそれ、肌トラブルの原因に！",
+      "text": "小さな情報のことだよ",
       "start": 5,
       "end": 10,
       "illustration_keywords": [
-        "鏡"
+        "パソコン"
       ],
-      "visual_note": "中央に手鏡のイラストを1点配置",
-      "highlight": "肌トラブル",
-      "motion": "わずかに傾く"
-    },
-    {
-      "text": "ブラシや化粧品には菌が移りやすい",
-      "start": 10,
-      "end": 15,
-      "illustration_keywords": [
-        "化粧ブラシ"
-      ],
-      "visual_note": "中央に化粧ブラシのイラストを1点配置",
-      "highlight": "菌",
+      "visual_note": "ノートパソコンのイラスト",
+      "highlight": "小さな情報",
       "motion": "ゆっくり拡大"
     },
     {
-      "text": "米国皮膚科学会も共有を禁止",
+      "text": "ログイン状態を覚える",
+      "start": 10,
+      "end": 15,
+      "illustration_keywords": [
+        "鍵"
+      ],
+      "visual_note": "鍵のイラスト",
+      "highlight": "ログイン状態",
+      "motion": "ゆっくり拡大"
+    },
+    {
+      "text": "毎回の手間が減るんだね",
       "start": 15,
       "end": 20,
       "illustration_keywords": [
-        "化粧品"
+        "スマートフォン"
       ],
-      "visual_note": "中央に化粧品セットのイラストを1点配置",
-      "highlight": "米国皮膚科学会",
-      "motion": "ゆっくり縮小"
+      "visual_note": "スマートフォンのイラスト",
+      "highlight": "手間が減る",
+      "motion": "ゆっくり拡大"
     }
   ],
   "sources": [
     {
-      "title": "American Academy of Dermatology: When to toss your makeup and sunscreen",
-      "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/replace-makeup-sunscreen"
+      "title": "Google Chrome Help: Clear, enable, and manage cookies in Chrome",
+      "url": "https://support.google.com/chrome/answer/95647"
     }
   ]
 }
