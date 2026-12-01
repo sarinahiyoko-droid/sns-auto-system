@@ -1,57 +1,57 @@
 {
-  "title": "ウェブサイトのCookieって何？",
-  "topic": "ウェブサイトのCookie",
-  "narration": "ネットで見かけるクッキーって何？実はブラウザに保存される小さな情報なんだ。ログイン状態や設定を覚えてくれてるよ。おかげで毎回パスワードを入れ直さなくていいんだね。",
+  "title": "おすすめ動画が似る理由",
+  "topic": "おすすめ動画が似た内容ばかりになる理由",
+  "narration": "おすすめ動画がいつも似ていませんか。実はこれ、偶然ではありません。あなたの視聴履歴や反応を分析し、興味を持ちそうな動画が選ばれているのです。そのため、見た動画の傾向がそのまま次のおすすめに強く反映されます。",
   "scenes": [
     {
-      "text": "ネットのクッキーって何？",
+      "text": "おすすめが似る理由",
       "start": 0,
       "end": 5,
       "illustration_keywords": [
-        "クッキー"
+        "スマートフォン"
       ],
-      "visual_note": "クッキーのイラスト",
-      "highlight": "クッキー",
+      "visual_note": "中央にスマートフォンを使う人のイラスト",
+      "highlight": "おすすめ",
       "motion": "ゆっくり拡大"
     },
     {
-      "text": "小さな情報のことだよ",
+      "text": "実は偶然じゃない？",
       "start": 5,
       "end": 10,
       "illustration_keywords": [
         "パソコン"
       ],
-      "visual_note": "ノートパソコンのイラスト",
-      "highlight": "小さな情報",
-      "motion": "ゆっくり拡大"
+      "visual_note": "中央にパソコン画面を見る人のイラスト",
+      "highlight": "偶然",
+      "motion": "わずかに回転"
     },
     {
-      "text": "ログイン状態を覚える",
+      "text": "履歴や反応を分析",
       "start": 10,
       "end": 15,
       "illustration_keywords": [
-        "鍵"
+        "虫眼鏡"
       ],
-      "visual_note": "鍵のイラスト",
-      "highlight": "ログイン状態",
-      "motion": "ゆっくり拡大"
+      "visual_note": "中央に虫眼鏡と書類のイラスト",
+      "highlight": "履歴",
+      "motion": "ゆっくり手前に引く"
     },
     {
-      "text": "毎回の手間が減るんだね",
+      "text": "次のおすすめに直結",
       "start": 15,
       "end": 20,
       "illustration_keywords": [
-        "スマートフォン"
+        "矢印"
       ],
-      "visual_note": "スマートフォンのイラスト",
-      "highlight": "手間が減る",
-      "motion": "ゆっくり拡大"
+      "visual_note": "中央に大きな矢印のイラスト",
+      "highlight": "反映",
+      "motion": "右へスライド"
     }
   ],
   "sources": [
     {
-      "title": "Google Chrome Help: Clear, enable, and manage cookies in Chrome",
-      "url": "https://support.google.com/chrome/answer/95647"
+      "title": "YouTube Help: How YouTube recommendations work",
+      "url": "https://support.google.com/youtube/answer/6342839"
     }
   ]
 }
