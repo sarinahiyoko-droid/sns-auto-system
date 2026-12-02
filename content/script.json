@@ -1,57 +1,57 @@
 {
-  "title": "おすすめ動画が似る理由",
-  "topic": "おすすめ動画が似た内容ばかりになる理由",
-  "narration": "おすすめ動画がいつも似ていませんか。実はこれ、偶然ではありません。あなたの視聴履歴や反応を分析し、興味を持ちそうな動画が選ばれているのです。そのため、見た動画の傾向がそのまま次のおすすめに強く反映されます。",
+  "title": "メイクブラシはいつ洗う？",
+  "topic": "メイク・美容の実用知識",
+  "narration": "メイクブラシって、いつ洗っていますか？毎日使うそのブラシ、実は汚れがたまっているんです。米国皮膚科学会によると、七日から十日ごとに洗うのがおすすめ。皮脂や汚れが肌荒れの原因になりますよ。",
   "scenes": [
     {
-      "text": "おすすめが似る理由",
+      "text": "メイクブラシ、いつ洗ってる？",
       "start": 0,
       "end": 5,
       "illustration_keywords": [
-        "スマートフォン"
+        "化粧ブラシ"
       ],
-      "visual_note": "中央にスマートフォンを使う人のイラスト",
-      "highlight": "おすすめ",
+      "visual_note": "中央に化粧ブラシのイラストを1点配置",
+      "highlight": "いつ洗ってる？",
       "motion": "ゆっくり拡大"
     },
     {
-      "text": "実は偶然じゃない？",
+      "text": "実は汚れがたまっている！",
       "start": 5,
       "end": 10,
       "illustration_keywords": [
-        "パソコン"
+        "化粧品"
       ],
-      "visual_note": "中央にパソコン画面を見る人のイラスト",
-      "highlight": "偶然",
-      "motion": "わずかに回転"
+      "visual_note": "中央に化粧品のイラストを1点配置",
+      "highlight": "汚れがたまっている",
+      "motion": "わずかに揺れる"
     },
     {
-      "text": "履歴や反応を分析",
+      "text": "7〜10日ごとに洗おう",
       "start": 10,
       "end": 15,
       "illustration_keywords": [
-        "虫眼鏡"
+        "カレンダー"
       ],
-      "visual_note": "中央に虫眼鏡と書類のイラスト",
-      "highlight": "履歴",
-      "motion": "ゆっくり手前に引く"
+      "visual_note": "中央にカレンダーのイラストを1点配置",
+      "highlight": "7〜10日ごと",
+      "motion": "ゆっくり拡大"
     },
     {
-      "text": "次のおすすめに直結",
+      "text": "放置すると肌荒れの原因に",
       "start": 15,
       "end": 20,
       "illustration_keywords": [
-        "矢印"
+        "鏡"
       ],
-      "visual_note": "中央に大きな矢印のイラスト",
-      "highlight": "反映",
-      "motion": "右へスライド"
+      "visual_note": "中央に鏡を見る人のイラストを1点配置",
+      "highlight": "肌荒れ",
+      "motion": "わずかに縮小"
     }
   ],
   "sources": [
     {
-      "title": "YouTube Help: How YouTube recommendations work",
-      "url": "https://support.google.com/youtube/answer/6342839"
+      "title": "American Academy of Dermatology: How to clean your makeup brushes",
+      "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/routine/clean-your-makeup-brushes"
     }
   ]
 }
