@@ -1,57 +1,57 @@
 {
-  "title": "メイクブラシはいつ洗う？",
+  "title": "マスカラは3か月で捨てて！その理由",
   "topic": "メイク・美容の実用知識",
-  "narration": "メイクブラシって、いつ洗っていますか？毎日使うそのブラシ、実は汚れがたまっているんです。米国皮膚科学会によると、七日から十日ごとに洗うのがおすすめ。皮脂や汚れが肌荒れの原因になりますよ。",
+  "narration": "マスカラ、いつから使ってますか？実はそれ、危険かもしれません。開封後およそ3か月で交換するのが目安なんです。古い化粧品には細菌やカビが繁殖しやすく、目の感染症や肌トラブルの原因になりますよ。",
   "scenes": [
     {
-      "text": "メイクブラシ、いつ洗ってる？",
+      "text": "マスカラ、いつから使ってる？",
       "start": 0,
       "end": 5,
       "illustration_keywords": [
-        "化粧ブラシ"
+        "マスカラ"
       ],
-      "visual_note": "中央に化粧ブラシのイラストを1点配置",
-      "highlight": "いつ洗ってる？",
+      "visual_note": "中央にマスカラのイラストを配置",
+      "highlight": "いつから",
       "motion": "ゆっくり拡大"
     },
     {
-      "text": "実は汚れがたまっている！",
+      "text": "実はそれ、危険かも",
       "start": 5,
       "end": 10,
       "illustration_keywords": [
         "化粧品"
       ],
-      "visual_note": "中央に化粧品のイラストを1点配置",
-      "highlight": "汚れがたまっている",
-      "motion": "わずかに揺れる"
+      "visual_note": "中央にメイク道具のイラストを配置",
+      "highlight": "危険",
+      "motion": "少し右に傾ける"
     },
     {
-      "text": "7〜10日ごとに洗おう",
+      "text": "3か月での交換が目安",
       "start": 10,
       "end": 15,
       "illustration_keywords": [
         "カレンダー"
       ],
-      "visual_note": "中央にカレンダーのイラストを1点配置",
-      "highlight": "7〜10日ごと",
-      "motion": "ゆっくり拡大"
+      "visual_note": "中央にカレンダーのイラストを配置",
+      "highlight": "3か月",
+      "motion": "ゆっくりズームイン"
     },
     {
-      "text": "放置すると肌荒れの原因に",
+      "text": "雑菌が繁殖して肌トラブルに",
       "start": 15,
       "end": 20,
       "illustration_keywords": [
-        "鏡"
+        "バイ菌"
       ],
-      "visual_note": "中央に鏡を見る人のイラストを1点配置",
-      "highlight": "肌荒れ",
-      "motion": "わずかに縮小"
+      "visual_note": "中央にバイ菌のキャラクターのイラストを配置",
+      "highlight": "肌トラブル",
+      "motion": "ゆっくり縮小"
     }
   ],
   "sources": [
     {
-      "title": "American Academy of Dermatology: How to clean your makeup brushes",
-      "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/routine/clean-your-makeup-brushes"
+      "title": "American Academy of Dermatology: When to toss your makeup and sunscreen",
+      "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/replace-makeup-sunscreen"
     }
   ]
 }
