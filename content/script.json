@@ -1,57 +1,57 @@
 {
-  "title": "マスカラは3か月で捨てて！その理由",
-  "topic": "メイク・美容の実用知識",
-  "narration": "マスカラ、いつから使ってますか？実はそれ、危険かもしれません。開封後およそ3か月で交換するのが目安なんです。古い化粧品には細菌やカビが繁殖しやすく、目の感染症や肌トラブルの原因になりますよ。",
+  "title": "ニキビ肌のファンデ選び",
+  "topic": "メイク・美容",
+  "narration": "ニキビがあるときのファンデ選び、迷っていませんか？実は選び方にコツがあるんです。毛穴を詰まらせにくい表示を確認して選ぶのがポイントです。ただし全員に同じ製品が合うわけではありません。",
   "scenes": [
     {
-      "text": "マスカラ、いつから使ってる？",
+      "text": "ニキビ肌のファンデ選び",
       "start": 0,
       "end": 5,
       "illustration_keywords": [
-        "マスカラ"
+        "ファンデーション"
       ],
-      "visual_note": "中央にマスカラのイラストを配置",
-      "highlight": "いつから",
+      "visual_note": "中央にファンデーションのイラスト",
+      "highlight": "ファンデ選び",
       "motion": "ゆっくり拡大"
     },
     {
-      "text": "実はそれ、危険かも",
+      "text": "選び方にコツがある？",
       "start": 5,
       "end": 10,
       "illustration_keywords": [
-        "化粧品"
+        "鏡"
       ],
-      "visual_note": "中央にメイク道具のイラストを配置",
-      "highlight": "危険",
-      "motion": "少し右に傾ける"
+      "visual_note": "中央に手鏡のイラスト",
+      "highlight": "コツ",
+      "motion": "ゆっくり拡大"
     },
     {
-      "text": "3か月での交換が目安",
+      "text": "毛穴を詰まらせにくい表示",
       "start": 10,
       "end": 15,
       "illustration_keywords": [
-        "カレンダー"
+        "化粧品"
       ],
-      "visual_note": "中央にカレンダーのイラストを配置",
-      "highlight": "3か月",
-      "motion": "ゆっくりズームイン"
+      "visual_note": "中央に化粧品のイラスト",
+      "highlight": "表示",
+      "motion": "ゆっくり拡大"
     },
     {
-      "text": "雑菌が繁殖して肌トラブルに",
+      "text": "全員に合うわけではない",
       "start": 15,
       "end": 20,
       "illustration_keywords": [
-        "バイ菌"
+        "女性"
       ],
-      "visual_note": "中央にバイ菌のキャラクターのイラストを配置",
-      "highlight": "肌トラブル",
-      "motion": "ゆっくり縮小"
+      "visual_note": "中央に悩む女性のイラスト",
+      "highlight": "全員に合うわけではない",
+      "motion": "ゆっくり拡大"
     }
   ],
   "sources": [
     {
-      "title": "American Academy of Dermatology: When to toss your makeup and sunscreen",
-      "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/replace-makeup-sunscreen"
+      "title": "American Academy of Dermatology: I have acne! Is it okay to wear makeup?",
+      "url": "https://www.aad.org/public/diseases/acne/causes/makeup"
     }
   ]
 }
