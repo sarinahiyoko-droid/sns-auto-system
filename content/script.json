@@ -1,57 +1,57 @@
 {
-  "title": "ニキビ肌のファンデ選び",
-  "topic": "メイク・美容",
-  "narration": "ニキビがあるときのファンデ選び、迷っていませんか？実は選び方にコツがあるんです。毛穴を詰まらせにくい表示を確認して選ぶのがポイントです。ただし全員に同じ製品が合うわけではありません。",
+  "title": "シークレットモードの本当の仕組み",
+  "topic": "ネットの仕組み",
+  "narration": "シークレットモードなら安心、って思っていませんか？実は端末に履歴を残さないだけなんです。アクセスしたサイトや会社の管理者には、ネットの利用がしっかり見えています。だから完全に隠せるわけじゃないんです。",
   "scenes": [
     {
-      "text": "ニキビ肌のファンデ選び",
+      "text": "シークレットモードなら安心？",
       "start": 0,
       "end": 5,
       "illustration_keywords": [
-        "ファンデーション"
+        "スマートフォン"
       ],
-      "visual_note": "中央にファンデーションのイラスト",
-      "highlight": "ファンデ選び",
+      "visual_note": "スマートフォンを見ている人のイラスト",
+      "highlight": "安心",
       "motion": "ゆっくり拡大"
     },
     {
-      "text": "選び方にコツがある？",
+      "text": "実は端末に履歴を残さないだけ",
       "start": 5,
       "end": 10,
       "illustration_keywords": [
-        "鏡"
+        "パソコン"
       ],
-      "visual_note": "中央に手鏡のイラスト",
-      "highlight": "コツ",
-      "motion": "ゆっくり拡大"
+      "visual_note": "パソコンの画面を見ている人のイラスト",
+      "highlight": "履歴",
+      "motion": "わずかに傾く"
     },
     {
-      "text": "毛穴を詰まらせにくい表示",
+      "text": "アクセス先や会社には見えています",
       "start": 10,
       "end": 15,
       "illustration_keywords": [
-        "化粧品"
+        "Wi-Fi"
       ],
-      "visual_note": "中央に化粧品のイラスト",
-      "highlight": "表示",
+      "visual_note": "Wi-Fiの電波マークのイラスト",
+      "highlight": "見えています",
       "motion": "ゆっくり拡大"
     },
     {
-      "text": "全員に合うわけではない",
+      "text": "だから完全に隠せるわけじゃない",
       "start": 15,
       "end": 20,
       "illustration_keywords": [
-        "女性"
+        "鍵"
       ],
-      "visual_note": "中央に悩む女性のイラスト",
-      "highlight": "全員に合うわけではない",
-      "motion": "ゆっくり拡大"
+      "visual_note": "鍵のイラスト",
+      "highlight": "隠せるわけじゃない",
+      "motion": "少し縮小"
     }
   ],
   "sources": [
     {
-      "title": "American Academy of Dermatology: I have acne! Is it okay to wear makeup?",
-      "url": "https://www.aad.org/public/diseases/acne/causes/makeup"
+      "title": "Google Chrome Help: Browse in Incognito mode",
+      "url": "https://support.google.com/chrome/answer/95464"
     }
   ]
 }
