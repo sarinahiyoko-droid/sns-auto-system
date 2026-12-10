@@ -1,57 +1,57 @@
 {
-  "title": "シークレットモードの本当の仕組み",
-  "topic": "ネットの仕組み",
-  "narration": "シークレットモードなら安心、って思っていませんか？実は端末に履歴を残さないだけなんです。アクセスしたサイトや会社の管理者には、ネットの利用がしっかり見えています。だから完全に隠せるわけじゃないんです。",
+  "title": "ウェブサイトのCookieって何？",
+  "topic": "ウェブサイトのCookieの仕組み",
+  "narration": "ネットで見かけるCookieって一体なに？実はブラウザに保存される小さな情報なんだ。ログイン状態やショッピングカートの中身を覚えるために使われているよ。サイトごとに保存されて、私たちのネット利用を便利にしているんだね。",
   "scenes": [
     {
-      "text": "シークレットモードなら安心？",
+      "text": "ネットで見かける\nCookieってなに？",
       "start": 0,
       "end": 5,
       "illustration_keywords": [
         "スマートフォン"
       ],
-      "visual_note": "スマートフォンを見ている人のイラスト",
-      "highlight": "安心",
+      "visual_note": "中央にスマートフォンのイラスト",
+      "highlight": "Cookie",
       "motion": "ゆっくり拡大"
     },
     {
-      "text": "実は端末に履歴を残さないだけ",
+      "text": "ブラウザに保存される\n小さな情報のこと",
       "start": 5,
       "end": 10,
       "illustration_keywords": [
         "パソコン"
       ],
-      "visual_note": "パソコンの画面を見ている人のイラスト",
-      "highlight": "履歴",
-      "motion": "わずかに傾く"
+      "visual_note": "中央にパソコンのイラスト",
+      "highlight": "小さな情報",
+      "motion": "ゆっくり縮小"
     },
     {
-      "text": "アクセス先や会社には見えています",
+      "text": "ログイン状態や\nカートの中身を記憶",
       "start": 10,
       "end": 15,
       "illustration_keywords": [
-        "Wi-Fi"
+        "買い物カゴ"
       ],
-      "visual_note": "Wi-Fiの電波マークのイラスト",
-      "highlight": "見えています",
+      "visual_note": "中央に買い物カゴのイラスト",
+      "highlight": "記憶",
       "motion": "ゆっくり拡大"
     },
     {
-      "text": "だから完全に隠せるわけじゃない",
+      "text": "私たちのネット利用を\n便利にしているんだ",
       "start": 15,
       "end": 20,
       "illustration_keywords": [
         "鍵"
       ],
-      "visual_note": "鍵のイラスト",
-      "highlight": "隠せるわけじゃない",
-      "motion": "少し縮小"
+      "visual_note": "中央に鍵のイラスト",
+      "highlight": "便利",
+      "motion": "ゆっくり縮小"
     }
   ],
   "sources": [
     {
-      "title": "Google Chrome Help: Browse in Incognito mode",
-      "url": "https://support.google.com/chrome/answer/95464"
+      "title": "Google Chrome Help: Clear, enable, and manage cookies in Chrome",
+      "url": "https://support.google.com/chrome/answer/95647"
     }
   ]
 }
