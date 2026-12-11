@@ -1,57 +1,57 @@
 {
-  "title": "ウェブサイトのCookieって何？",
-  "topic": "ウェブサイトのCookieの仕組み",
-  "narration": "ネットで見かけるCookieって一体なに？実はブラウザに保存される小さな情報なんだ。ログイン状態やショッピングカートの中身を覚えるために使われているよ。サイトごとに保存されて、私たちのネット利用を便利にしているんだね。",
+  "title": "おすすめ動画が似る理由",
+  "topic": "動画サービスのおすすめの仕組み",
+  "narration": "好きでもない動画ばかりおすすめに出ませんか？実はそれ、あなたの過去の視聴履歴や反応が原因です。システムが興味を持ちそうだと判断すると、似た傾向の動画が次々に選ばれます。自分の行動がおすすめを作っていたんです。",
   "scenes": [
     {
-      "text": "ネットで見かける\nCookieってなに？",
+      "text": "おすすめが似る理由",
       "start": 0,
       "end": 5,
       "illustration_keywords": [
         "スマートフォン"
       ],
-      "visual_note": "中央にスマートフォンのイラスト",
-      "highlight": "Cookie",
+      "visual_note": "スマートフォンのイラスト",
+      "highlight": "おすすめ",
       "motion": "ゆっくり拡大"
     },
     {
-      "text": "ブラウザに保存される\n小さな情報のこと",
+      "text": "視聴履歴が原因？",
       "start": 5,
       "end": 10,
       "illustration_keywords": [
         "パソコン"
       ],
-      "visual_note": "中央にパソコンのイラスト",
-      "highlight": "小さな情報",
-      "motion": "ゆっくり縮小"
+      "visual_note": "パソコンのイラスト",
+      "highlight": "視聴履歴",
+      "motion": "少しずつ右に移動"
     },
     {
-      "text": "ログイン状態や\nカートの中身を記憶",
+      "text": "興味を予測して表示",
       "start": 10,
       "end": 15,
       "illustration_keywords": [
-        "買い物カゴ"
+        "メール"
       ],
-      "visual_note": "中央に買い物カゴのイラスト",
-      "highlight": "記憶",
-      "motion": "ゆっくり拡大"
+      "visual_note": "メールのイラスト",
+      "highlight": "予測",
+      "motion": "ゆっくり回転"
     },
     {
-      "text": "私たちのネット利用を\n便利にしているんだ",
+      "text": "行動がおすすめを作る",
       "start": 15,
       "end": 20,
       "illustration_keywords": [
         "鍵"
       ],
-      "visual_note": "中央に鍵のイラスト",
-      "highlight": "便利",
+      "visual_note": "鍵のイラスト",
+      "highlight": "行動",
       "motion": "ゆっくり縮小"
     }
   ],
   "sources": [
     {
-      "title": "Google Chrome Help: Clear, enable, and manage cookies in Chrome",
-      "url": "https://support.google.com/chrome/answer/95647"
+      "title": "YouTube Help: How YouTube recommendations work",
+      "url": "https://support.google.com/youtube/answer/6342839"
     }
   ]
 }
