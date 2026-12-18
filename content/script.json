@@ -1,57 +1,57 @@
 {
-  "title": "おすすめ動画が似る理由",
-  "topic": "動画サービスのおすすめの仕組み",
-  "narration": "好きでもない動画ばかりおすすめに出ませんか？実はそれ、あなたの過去の視聴履歴や反応が原因です。システムが興味を持ちそうだと判断すると、似た傾向の動画が次々に選ばれます。自分の行動がおすすめを作っていたんです。",
+  "title": "日焼け止めにも期限があるって本当？",
+  "topic": "メイク・美容の実用知識",
+  "narration": "去年買った日焼け止め、まだ使っていませんか？実は日焼け止めにも使用期限があるんです。期限が切れると成分が分解されて、紫外線から肌を守れなくなってしまいます。新しいものに買い替えましょう。",
   "scenes": [
     {
-      "text": "おすすめが似る理由",
+      "text": "去年買った日焼け止め、まだ使っていませんか？",
       "start": 0,
       "end": 5,
       "illustration_keywords": [
-        "スマートフォン"
+        "日焼け止め"
       ],
-      "visual_note": "スマートフォンのイラスト",
-      "highlight": "おすすめ",
-      "motion": "ゆっくり拡大"
+      "visual_note": "中央に日焼け止めのイラストを1点配置する",
+      "highlight": "日焼け止め",
+      "motion": "ゆっくり拡大する"
     },
     {
-      "text": "視聴履歴が原因？",
+      "text": "実は日焼け止めにも使用期限があるんです",
       "start": 5,
       "end": 10,
       "illustration_keywords": [
-        "パソコン"
+        "カレンダー"
       ],
-      "visual_note": "パソコンのイラスト",
-      "highlight": "視聴履歴",
-      "motion": "少しずつ右に移動"
+      "visual_note": "中央にカレンダーのイラストを1点配置する",
+      "highlight": "使用期限",
+      "motion": "少し右に傾く"
     },
     {
-      "text": "興味を予測して表示",
+      "text": "期限が切れると成分が分解されてしまいます",
       "start": 10,
       "end": 15,
       "illustration_keywords": [
-        "メール"
+        "化学"
       ],
-      "visual_note": "メールのイラスト",
-      "highlight": "予測",
-      "motion": "ゆっくり回転"
+      "visual_note": "中央にフラスコのイラストを1点配置する",
+      "highlight": "成分が分解",
+      "motion": "ゆっくり縮小する"
     },
     {
-      "text": "行動がおすすめを作る",
+      "text": "紫外線から肌を守れないので買い替えましょう",
       "start": 15,
       "end": 20,
       "illustration_keywords": [
-        "鍵"
+        "買い物"
       ],
-      "visual_note": "鍵のイラスト",
-      "highlight": "行動",
-      "motion": "ゆっくり縮小"
+      "visual_note": "中央にショッピングバッグのイラストを1点配置する",
+      "highlight": "買い替え",
+      "motion": "ゆっくり拡大する"
     }
   ],
   "sources": [
     {
-      "title": "YouTube Help: How YouTube recommendations work",
-      "url": "https://support.google.com/youtube/answer/6342839"
+      "title": "American Academy of Dermatology: When to toss your makeup and sunscreen",
+      "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/replace-makeup-sunscreen"
     }
   ]
 }
