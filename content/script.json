@@ -1,57 +1,57 @@
 {
-  "title": "日焼け止めにも期限があるって本当？",
-  "topic": "メイク・美容の実用知識",
-  "narration": "去年買った日焼け止め、まだ使っていませんか？実は日焼け止めにも使用期限があるんです。期限が切れると成分が分解されて、紫外線から肌を守れなくなってしまいます。新しいものに買い替えましょう。",
+  "title": "メイクブラシはいつ洗うべき？",
+  "topic": "メイクブラシの正しい洗浄頻度",
+  "narration": "メイクブラシって、何日ごとに洗っていますか？実は、驚くほど短い期間での洗浄が推奨されているんです。米国皮膚科学会によると、メイクブラシは七日から十日ごとに洗うのがベスト。汚れや皮脂をそのままにすると、肌荒れの原因になってしまいますよ。",
   "scenes": [
     {
-      "text": "去年買った日焼け止め、まだ使っていませんか？",
+      "text": "メイクブラシは何日ごとに洗う？",
       "start": 0,
       "end": 5,
       "illustration_keywords": [
-        "日焼け止め"
+        "化粧ブラシ"
       ],
-      "visual_note": "中央に日焼け止めのイラストを1点配置する",
-      "highlight": "日焼け止め",
-      "motion": "ゆっくり拡大する"
+      "visual_note": "中央に化粧ブラシのイラストを配置",
+      "highlight": "何日ごと",
+      "motion": "ゆっくり拡大"
     },
     {
-      "text": "実は日焼け止めにも使用期限があるんです",
+      "text": "実は驚くほど短い期間が正解",
       "start": 5,
       "end": 10,
       "illustration_keywords": [
-        "カレンダー"
+        "鏡"
       ],
-      "visual_note": "中央にカレンダーのイラストを1点配置する",
-      "highlight": "使用期限",
-      "motion": "少し右に傾く"
+      "visual_note": "中央に手鏡のイラストを配置",
+      "highlight": "短い期間",
+      "motion": "わずかに傾く"
     },
     {
-      "text": "期限が切れると成分が分解されてしまいます",
+      "text": "皮膚科学会が勧める驚きの頻度",
       "start": 10,
       "end": 15,
       "illustration_keywords": [
-        "化学"
+        "口紅"
       ],
-      "visual_note": "中央にフラスコのイラストを1点配置する",
-      "highlight": "成分が分解",
-      "motion": "ゆっくり縮小する"
+      "visual_note": "中央に口紅のイラストを配置",
+      "highlight": "7〜10日",
+      "motion": "ゆっくり拡大"
     },
     {
-      "text": "紫外線から肌を守れないので買い替えましょう",
+      "text": "放置すると肌荒れの原因に",
       "start": 15,
       "end": 20,
       "illustration_keywords": [
-        "買い物"
+        "化粧品"
       ],
-      "visual_note": "中央にショッピングバッグのイラストを1点配置する",
-      "highlight": "買い替え",
-      "motion": "ゆっくり拡大する"
+      "visual_note": "中央に化粧品セットのイラストを配置",
+      "highlight": "肌荒れ",
+      "motion": "わずかに揺れる"
     }
   ],
   "sources": [
     {
-      "title": "American Academy of Dermatology: When to toss your makeup and sunscreen",
-      "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/replace-makeup-sunscreen"
+      "title": "American Academy of Dermatology: How to clean your makeup brushes",
+      "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/routine/clean-your-makeup-brushes"
     }
   ]
 }
